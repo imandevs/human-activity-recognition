@@ -1,0 +1,5 @@
+Model,Accuracy
+Logistic Regression,0.9545
+KNN,0.8836
+Decision Tree,0.8622
+Naive Bayes,0.7703
